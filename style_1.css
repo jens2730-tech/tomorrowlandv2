@@ -1,29 +1,11 @@
-/* =========================================================
-   TOMORROWLAND — PROJECT 2
-   One stylesheet shared by all three pages:
-   index.html (Home), lineup.html (Lineup), tickets.html (Tickets/FAQ)
-
-   HOW THIS FILE IS ORGANIZED (read top to bottom):
-   1. Fonts + CSS variables (colors, spacing)
-   2. Reset / base styles
-   3. Reusable pieces: buttons, section titles
-   4. Navigation bar (same on every page)
-   5. Home page hero + lineup strip + ticket cards
-   6. Lineup page (search bar, day tabs, artist carousel)
-   7. Tickets page (ticket header + FAQ accordion)
-   8. Footer (same on every page)
-   9. Small responsive tweaks
-   ========================================================= */
-
-/* ---------- 1. Fonts + variables ---------- */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
   --black: #0a0a0f;
-  --dark-bg: #0d0710;        /* near-black purple used behind hero sections */
+  --dark-bg: #0d0710;        
   --dark-bg-2: #15091f;
   --white: #ffffff;
-  --muted: #b9b4c2;          /* light grey text on dark backgrounds */
+  --muted: #b9b4c2;         
   --accent-green: #7cff6b;
   --accent-pink: #ff8fd6;
   --accent-gold: #ffcf7a;
@@ -35,7 +17,6 @@
   --nav-height: 64px;
 }
 
-/* ---------- 2. Reset / base styles ---------- */
 * {
   margin: 0;
   padding: 0;
@@ -79,9 +60,7 @@ ul {
   padding: 0 40px;
 }
 
-/* ---------- 3. Reusable pieces ---------- */
 
-/* Pill-shaped buttons used everywhere (Buy Tickets, Select, Get Tickets...) */
 .btn {
   display: inline-block;
   padding: 14px 32px;
@@ -131,7 +110,7 @@ ul {
   text-decoration: underline;
 }
 
-/* ---------- 4. Navigation bar ---------- */
+
 .site-nav {
   position: sticky;
   top: 0;
@@ -173,7 +152,7 @@ ul {
   border-bottom: 2px solid var(--black);
 }
 
-/* ---------- 5. HOME PAGE: hero ---------- */
+
 .hero {
   min-height: 640px;
   display: flex;
@@ -210,7 +189,7 @@ ul {
   flex-wrap: wrap;
 }
 
-/* Lineup highlights strip (home page) */
+
 .highlights {
   background: var(--dark-bg);
   padding: 56px 0;
@@ -243,7 +222,6 @@ ul {
   flex-shrink: 0;
 }
 
-/* Ticket cards (reused on Home AND Tickets page) */
 .tickets-section {
   background: radial-gradient(circle at 75% 20%, #3a1130 0%, var(--dark-bg) 65%);
   padding: 56px 0 80px;
@@ -282,7 +260,6 @@ ul {
   align-self: center;
 }
 
-/* ---------- 6. LINEUP PAGE ---------- */
 .lineup-hero {
   background: radial-gradient(circle at 60% 25%, #3a1130 0%, var(--dark-bg) 70%);
   padding: 50px 0 36px;
@@ -339,7 +316,6 @@ ul {
   border-color: var(--white);
 }
 
-/* Artist carousel */
 .carousel-section {
   background: var(--black);
   padding: 50px 0 70px;
@@ -402,7 +378,7 @@ ul {
 }
 
 .progress-bar {
-  display: none; /* hidden by default... */
+  display: none; 
   height: 4px;
   background: rgba(255,255,255,0.25);
   margin: 0 12px 10px;
@@ -411,7 +387,7 @@ ul {
 }
 
 .artist-card.featured .progress-bar {
-  display: block; /* ...and only shown on whichever card is "featured" */
+  display: block; 
 }
 
 .progress-bar span {
@@ -440,7 +416,6 @@ ul {
   background: rgba(255,255,255,0.1);
 }
 
-/* ---------- 7. TICKETS PAGE ---------- */
 .tickets-header {
   background: radial-gradient(circle at 80% 10%, #3a1130 0%, var(--dark-bg) 65%);
   padding: 64px 0 40px;
@@ -512,7 +487,6 @@ ul {
   padding-bottom: 20px;
 }
 
-/* ---------- 8. Footer (same on every page) ---------- */
 .site-footer {
   background: var(--black);
   border-top: 1px solid rgba(255,255,255,0.1);
@@ -566,10 +540,7 @@ ul {
   font-size: 0.95rem;
 }
 
-/* Scrolling sponsor banner (lineup.html + index.html)
-   One simple idea: the list starts just off-screen to the right,
-   and the animation slides it all the way to just off-screen on
-   the left, forever. */
+
 .partners-marquee {
   overflow: hidden;
   width: 100%;
@@ -591,7 +562,6 @@ ul {
   to   { transform: translateX(-100%); }
 }
 
-/* ---------- 9. Small responsive tweaks ---------- */
 @media (max-width: 720px) {
   .container { padding: 0 20px; }
   .nav-links { gap: 14px; font-size: 0.7rem; }
